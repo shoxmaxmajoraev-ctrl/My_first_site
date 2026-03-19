@@ -1,10 +1,264 @@
 <!DOCTYPE html>
-<html>
+<html lang="uz">
 <head>
-    <meta http-equiv="refresh" content="0; url=main_menu.html">
-    <title>Redirecting...</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maxmajoʼrayev Shoxbek | Portfolio</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <style>
+        :root {
+            --bg-deep: #050505;
+            --accent-gold: #d4af37;
+            --accent-blue: #00d2ff;
+            --text-main: #e0e0e0;
+            --glass: rgba(255, 255, 255, 0.03);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            font-family: 'Outfit', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+
+        .bg-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, #1a1a2e 0%, #050505 100%);
+            z-index: -1;
+        }
+
+        nav {
+            padding: 1.5rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(5, 5, 5, 0.8);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            z-index: 100;
+        }
+
+        .brand {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+        }
+
+        .hero {
+    min-height: 100vh; 
+    padding-top: 120px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+        }
+
+
+        .hero h1 {
+            font-size: clamp(3rem, 10vw, 6rem);
+            line-height: 1.2;
+            margin-bottom: 25px;
+            background: linear-gradient(to right, #fff, var(--accent-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            color: #888;
+            max-width: 850px;
+            letter-spacing: 1px;
+            line-height: 1.6;
+        }
+
+        /* Yangi qo'shilgan uslublar */
+        .katta { font-weight: bold; color: #fff; font-size: 1.1em; }
+        .more-info { display: none; margin-top: 15px; text-align: left; border-top: 1px solid rgba(212,175,55,0.2); padding-top: 10px; }
+        .btn-toggle { background: none; border: 1px solid var(--accent-gold); color: var(--accent-gold); padding: 5px 15px; border-radius: 5px; cursor: pointer; margin-top: 10px; }
+        .batafsil-link { color: var(--accent-blue); display: block; margin-top: 10px; text-decoration: none; }
+
+        .grid-container {
+            padding: 100px 10%;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: var(--glass);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            padding: 40px;
+            border-radius: 24px;
+            transition: 0.4s;
+        }
+
+        .skill-card:hover { transform: translateY(-10px); border-color: var(--accent-gold); }
+
+        .skill-card i { font-size: 2rem; color: var(--accent-gold); margin-bottom: 20px; }
+
+        .projects { padding: 80px 10%; background: rgba(212, 175, 55, 0.02); }
+        .project-tag { display: inline-block; padding: 5px 15px; background: var(--accent-gold); color: black; border-radius: 50px; font-weight: 700; font-size: 0.8rem; margin-bottom: 15px; }
+
+        .cta-group { margin-top: 40px; display: flex; gap: 20px; }
+        .btn-main { padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: 600; transition: 0.3s; }
+        .btn-gold { background: var(--accent-gold); color: black; }
+        .btn-outline { border: 1px solid var(--accent-gold); color: var(--accent-gold); }
+
+        footer { padding: 60px 10%; text-align: center; border-top: 1px solid rgba(255,255,255,0.05); }
+        .social-links a { color: var(--text-main); font-size: 1.8rem; margin: 0 20px; }
+
+        @media (max-width: 768px) { .hero h1 { font-size: 3rem; } .cta-group { flex-direction: column; } }
+    </style>
 </head>
 <body>
-    <p>Agar sahifa avtomatik yuklanmasa, <a href="main_menu.html">bu yerni bosing</a>.</p>
+
+    <div class="bg-glow"></div>
+
+    <nav>
+        <div class="brand">MS.PORTFOLIO</div>
+        <div class="social-links" style="font-size: 1rem;">
+            <a href="https://t.me/orzulardagisi" target="_blank"><i class="fab fa-telegram"></i></a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1 class="animate__animated animate__fadeInUp">Maxmajo’rayev Shoxbek</h1>
+        <p class="animate__animated animate__fadeInUp animate__delay-1s">
+            Portfoilo saytimga xush kelibsiz! <br>
+            Men <span class="katta">Maxmajoʻrayev Shoxbek</span> Qashqadaryo viloyati, Koson tumani, Raximsoʻfi QFY(MFY) degan joydanman! <br>
+            Yoshim 14 da, 2011-yil 24-may sanasida tavallud topganman! <br>
+            Oʻzim shu tumanning 54-sonli umumiy oʻrta taʼlimi maktabining 8-b sinfida tahsil olaman! <br>
+            Asli ismim oʻrozbek, IT sohasiga meyoridan o'tgan qiziquvchiman! <br>
+            <span class="katta">Dasturchi • Startup engineer • Raqamli targʻibotchi • Yoʻl-yoʻriqshunos • Texnologiyalar yetakchisi</span> <br>
+            kabi nomlarim bor! Hozircha Pro dasturchi yoki ommalashgan platformalar egasi emasman!
+        </p>
+        
+        <div class="cta-group animate__animated animate__fadeInUp animate__delay-2s">
+            <a href="https://t.me/orzulardagisi" class="btn-main btn-gold">Bog'lanish</a>
+            <a href="#projects" class="btn-main btn-outline">G'oyalarim</a>
+        </div>
+    </section>
+
+    <section class="grid-container">
+        <div class="skill-card">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Dasturchi</h3>
+            <p>Murakkab tizimlar va foydalanuvchi uchun qulay interfeyslar yaratish mutaxassisi.</p>
+        </div>
+        <div class="skill-card">
+            <i class="fas fa-lightbulb"></i>
+            <h3>Startup Strateg</h3>
+            <p>G'oyadan mahsulotgacha bo'lgan yo'lni shakllantirish va biznes modellarni qurish.</p>
+        </div>
+        <div class="skill-card">
+            <i class="fas fa-bullhorn"></i>
+            <h3>Digital Promo</h3>
+            <p>Raqamli maydonlarda brendlarni targ'ib qilish va strategik o'sishni ta'minlash.</p>
+        </div>
+        <div class="skill-card">
+            <i class="fas fa-compass"></i>
+            <h3>Yo’l-yo’riqshunos</h3>
+            <p>Loyiha va shaxslarga maqsad sari to'g'ri strategiya tanlashda ko'maklashish.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 style="text-align: center; font-size: 2.5rem; margin-bottom: 50px;">Asosiy Loyihalar</h2>
+        <div class="grid-container" style="padding: 0;">
+            
+            <div class="skill-card">
+                <div class="project-tag">Ilm-fan</div>
+                <h3>SuperMaktab</h3>
+                <p>SuperMaktab - maktablar, o`quv markazlari, repetitorlar, tayyorlov guruhlari oʻqituvchilari va oʻquvchilari uchun innovatsion bot!</p>
+                <div id="sm-info" class="more-info">
+                    Koʻproq uchun: <br><br>
+                    — Maktab o‘quvchi va o‘qituvchi-xodimlarini ro‘yxatdan o‘tkazish! <br>
+                    — O‘quvchilar uchun profil menyusi (Ism, Sinf, Coin, ID, Yutuqlar va h.k.) <br>
+                    — Turnirlar va Musobaqalar tashkil qilish <br>
+                    — Keng qamrovli fanlar va intellektual tayyorlov <br>
+                    — O'qituvchilar uchun nazorat paneli <br>
+                    — AI muzokaralar va integratsiyalar <br>
+                    <a href="https://t.me/woxlog/280" class="batafsil-link">Batafsil(https://t.me/woxlog/280)</a>
+                </div>
+                <button class="btn-toggle" onclick="toggle('sm-info')">Ko'proq</button>
+            </div>
+
+            <div class="skill-card">
+                <div class="project-tag">Taʼlim</div>
+                <h3>ADABline</h3>
+                <p>ADABline - Oʻrgatuvchilar va oʻquvchilar oʻrtasida intellektual kurs muhitlari orqali birlashuv!</p>
+                <div id="ad-info" class="more-info">
+                    Koʻproq uchun: <br><br>
+                    70+ tur koʻrinishda vazifalardan kurslar yaratiladi (.adbl fayl). Kurs ID raqamlari orqali kuchli nazorat! <br>
+                    100% gʻoyalashtirilgan, Frontend qismi Figma dizaynda yaratilinmoqda! <br>
+                    <a href="https://t.me/woxlog/279" class="batafsil-link">Batafsil(https://t.me/woxlog/279)</a>
+                </div>
+                <button class="btn-toggle" onclick="toggle('ad-info')">Ko'proq</button>
+            </div>
+
+            <div class="skill-card">
+                <div class="project-tag">Ekologiya</div>
+                <h3>YashilDunyo</h3>
+                <p>Ekologik muammolarga raqamli yechim va tabiatni asrashga qaratilgan tirik g'oya.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="project-tag">Biznes</div>
+                <h3>Savdogar</h3>
+                <p>Savdo va tadbirkorlikni yangi bosqichga olib chiquvchi innovatsion platforma.</p>
+            </div>
+
+            <div class="skill-card">
+                <div class="project-tag">Biznes</div>
+                <h3>Ubano</h3>
+                <p>Tadbirkorlik, biznes va xizmatlar, real savdo-sotiqni avtomatlashtirish.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <h3 style="margin-bottom: 20px;">Men bilan bog'laning</h3>
+        <div class="social-links">
+            <a href="https://t.me/orzulardagisi"><i class="fab fa-telegram"></i></a>
+            <a href="https://t.me/woxlog"><i class="fas fa-paper-plane"></i></a>
+        </div>
+        <p style="margin-top: 30px; opacity: 0.5;">&copy; 2026 Maxmajo’rayev Shoxbek. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('mousemove', (e) => {
+            const glow = document.querySelector('.bg-glow');
+            const x = (e.clientX / window.innerWidth) * 100;
+            const y = (e.clientY / window.innerHeight) * 100;
+            glow.style.background = `radial-gradient(circle at ${x}% ${y}%, #1a1a2e 0%, #050505 100%)`;
+        });
+
+        function toggle(id) {
+            const el = document.getElementById(id);
+            el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+        }
+    </script>
 </body>
 </html>
+
